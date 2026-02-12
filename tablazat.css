@@ -1,0 +1,19 @@
+main{
+    width: 80%;
+    margin: auto;
+}
+
+table, tr, td{
+    margin-top: 20px;
+    border: 1px, black, solid;
+    border-collapse: collapse;
+}
+
+th{
+    border: 1px, black, solid;
+    border-collapse: collapse;
+}
+
+td{
+    padding: 10px;
+}

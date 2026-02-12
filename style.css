@@ -1,0 +1,14 @@
+main{
+    display: grid;
+    grid-template-areas: 'ar as';
+    width: 80%;
+    margin: auto;
+}
+
+article{
+    grid-area: ar;
+}
+
+aside{
+    grid-area: as;
+}
